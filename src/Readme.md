@@ -81,5 +81,5 @@ src
 │
 └── Main
 
-Conclusion
+Conclusion --- For PR
 This project demonstrates a scalable and extensible Smart Parking Lot System using industry-standard object-oriented design principles and design patterns. The architecture is designed to support future enhancements while maintaining clean separation of responsibilities and adherence to SOLID principles.
